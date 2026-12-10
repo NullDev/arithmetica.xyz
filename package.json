@@ -44,7 +44,7 @@
   "devDependencies": {
     "@babel/core": "^8.0.1",
     "@babel/eslint-parser": "^8.0.1",
-    "eslint": "^8.56.0",
+    "eslint": "^10.16.0",
     "lightningcss": "^1.23.0",
     "prepend-file": "^2.0.2",
     "sass": "^1.70.0",
